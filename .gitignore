@@ -1,0 +1,12 @@
+sp_dc.txt
+.sp_dc
+.env
+__pycache__/
+*.pyc
+descargas/*
+!descargas/.gitkeep
+tools/
+*.wav
+*.m4a
+*.mp4
+*.lrc

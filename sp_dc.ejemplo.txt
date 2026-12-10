@@ -1,0 +1,33 @@
+# ============================================================
+# Canvas de Spotify necesita la cookie sp_dc (NO alcanza con sp_t)
+# ============================================================
+#
+# ⚠ sp_dc = sesión de tu cuenta (como una contraseña temporal).
+#   NUNCA la pegues en chats, GitHub, Discord ni capturas.
+#   Si se filtró: cierra sesión en Spotify / "Cerrar en todos lados"
+#   y genera una nueva.
+#
+# sp_t aparece aunque NO estés logueado.
+# sp_dc SOLO aparece cuando ya iniciaste sesión en la web.
+#
+# Pasos (PC, Chrome/Edge):
+# 1) Abre https://open.spotify.com
+# 2) Asegúrate de estar LOGUEADO (arriba a la derecha debe verse tu foto/inicial,
+#    NO el botón "Iniciar sesión")
+# 3) Recarga la página (F5)
+# 4) F12 → pestaña Application (o Aplicación)
+# 5) Izquierda: Cookies → https://open.spotify.com
+# 6) En el filtro escribe: sp_dc
+# 7) Copia la columna Value (un texto largo, a veces empieza con AQ...)
+#
+# Si NO aparece sp_dc:
+# - Cierra sesión → vuelve a entrar → F5 → mira otra vez
+# - Prueba en ventana normal (no incógnito) o en otro navegador
+# - Alternativa: F12 → Network → recarga → click cualquier request a
+#   open.spotify.com → Headers → Request Headers → Cookie
+#   y copia TODO el renglón Cookie (puede incluir sp_t; sp_dc; sp_key...)
+#   El programa sabe sacar sp_dc de ahí.
+#
+# Copia este archivo como sp_dc.txt y pega ABAJO solo el valor o el Cookie completo:
+
+PEGA_AQUI_TU_SP_DC_O_COOKIE_COMPLETA
